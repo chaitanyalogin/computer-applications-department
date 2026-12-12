@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse, filter, sort, and save sample Computer Applications Department events.">
+  <meta name="theme-color" content="#101f3a">
+  <title>Events | Computer Applications Department</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">&lt;/&gt;</span><span>Computer<br>Applications</span></a>
+      <nav id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="events.html" aria-current="page">Events</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a></nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><span aria-hidden="true">☾</span></button>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1"><section class="page-intro"><div class="wrap">
+      <p class="eyebrow">Department calendar</p><h1>Find your next event.</h1><p>Browse the sample calendar for workshops, competitions, tech talks, and student showcases.</p>
+    </div></section>
+<section class="section wrap" aria-labelledby="calendar-title">
+  <div class="section-head"><h2 id="calendar-title">Event calendar</h2></div>
+  <div class="filters" hidden>
+    <label class="field">Search events<input type="search" id="event-search" placeholder="Search by title or topic"></label>
+    <label class="field">Event type<select id="event-category"><option value="">All types</option><option>Workshop</option><option>Competition</option><option>Tech Talk</option><option>Showcase</option></select></label>
+    <label class="field">Sort by<select id="event-order"><option value="earliest">Earliest first</option><option value="latest">Latest first</option></select></label>
+    <label class="saved-filter"><input type="checkbox" id="saved-only"> Saved only</label>
+  </div>
+  <p id="event-count" class="event-count" role="status" hidden></p>
+  <div id="event-grid" class="event-grid">
+        <article class="event-card" data-event="web-lab" data-category="Workshop" data-date="2027-01-16">
+          <div class="event-image">
+            <img src="images/lab.webp" alt="" width="800" height="500" loading="lazy">
+            <time datetime="2027-01-16" class="event-date" aria-label="JAN 16, 2027"><small>JAN</small>16</time>
+          </div>
+          <div class="event-body">
+            <p class="category">Workshop</p>
+            <h3>Build a Responsive Webpage</h3>
+            <p>Build a webpage with HTML and CSS, add navigation, and test it on a phone.</p>
+            <div class="event-footer">
+              <span>10:00 AM · Computer Lab</span>
+              <button type="button" class="save" data-save="web-lab" aria-pressed="false" aria-label="Save Build a Responsive Webpage" hidden>Save</button>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-event="code-sprint" data-category="Competition" data-date="2027-02-06">
+          <div class="event-image">
+            <img src="images/study.webp" alt="" width="800" height="500" loading="lazy">
+            <time datetime="2027-02-06" class="event-date" aria-label="FEB 06, 2027"><small>FEB</small>06</time>
+          </div>
+          <div class="event-body">
+            <p class="category">Competition</p>
+            <h3>Campus Code Sprint</h3>
+            <p>Team up to solve timed programming challenges and review your approach with peers.</p>
+            <div class="event-footer">
+              <span>9:00 AM · Computer Lab</span>
+              <button type="button" class="save" data-save="code-sprint" aria-pressed="false" aria-label="Save Campus Code Sprint" hidden>Save</button>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-event="portfolio" data-category="Tech Talk" data-date="2027-02-20">
+          <div class="event-image">
+            <img src="images/classroom.webp" alt="" width="800" height="500" loading="lazy">
+            <time datetime="2027-02-20" class="event-date" aria-label="FEB 20, 2027"><small>FEB</small>20</time>
+          </div>
+          <div class="event-body">
+            <p class="category">Tech Talk</p>
+            <h3>Building Your Developer Portfolio</h3>
+            <p>See how to present a project, explain your decisions, and share a working demo.</p>
+            <div class="event-footer">
+              <span>2:00 PM · Seminar Room</span>
+              <button type="button" class="save" data-save="portfolio" aria-pressed="false" aria-label="Save Building Your Developer Portfolio" hidden>Save</button>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-event="sql-lab" data-category="Workshop" data-date="2027-03-06">
+          <div class="event-image">
+            <img src="images/study.webp" alt="" width="800" height="500" loading="lazy">
+            <time datetime="2027-03-06" class="event-date" aria-label="MAR 06, 2027"><small>MAR</small>06</time>
+          </div>
+          <div class="event-body">
+            <p class="category">Workshop</p>
+            <h3>SQL Query Challenge</h3>
+            <p>Use a sample database to practice filtering, joins, and grouping.</p>
+            <div class="event-footer">
+              <span>10:00 AM · Computer Lab</span>
+              <button type="button" class="save" data-save="sql-lab" aria-pressed="false" aria-label="Save SQL Query Challenge" hidden>Save</button>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-event="project-demo" data-category="Showcase" data-date="2027-03-20">
+          <div class="event-image">
+            <img src="images/team.webp" alt="" width="800" height="500" loading="lazy">
+            <time datetime="2027-03-20" class="event-date" aria-label="MAR 20, 2027"><small>MAR</small>20</time>
+          </div>
+          <div class="event-body">
+            <p class="category">Showcase</p>
+            <h3>Student Demo Day</h3>
+            <p>Watch project demos and ask student teams how they solved a problem.</p>
+            <div class="event-footer">
+              <span>11:00 AM · Seminar Room</span>
+              <button type="button" class="save" data-save="project-demo" aria-pressed="false" aria-label="Save Student Demo Day" hidden>Save</button>
+            </div>
+          </div>
+        </article>
+        <article class="event-card" data-event="debugging" data-category="Tech Talk" data-date="2027-04-03">
+          <div class="event-image">
+            <img src="images/lab.webp" alt="" width="800" height="500" loading="lazy">
+            <time datetime="2027-04-03" class="event-date" aria-label="APR 03, 2027"><small>APR</small>03</time>
+          </div>
+          <div class="event-body">
+            <p class="category">Tech Talk</p>
+            <h3>Debugging in the Browser</h3>
+            <p>Use browser developer tools to track down layout and JavaScript issues.</p>
+            <div class="event-footer">
+              <span>2:00 PM · Seminar Room</span>
+              <button type="button" class="save" data-save="debugging" aria-pressed="false" aria-label="Save Debugging in the Browser" hidden>Save</button>
+            </div>
+          </div>
+        </article></div>
+  <p id="event-empty" class="empty-state" hidden>No events match. Try a different search or filter.</p>
+</section>
+</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>Computer Applications Department</strong><p>Academic project site with sample events and imagery.</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="events.html">Events</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

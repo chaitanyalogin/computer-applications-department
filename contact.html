@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use the demonstration enquiry form for activities and project collaboration.">
+  <meta name="theme-color" content="#101f3a">
+  <title>Contact and join | Computer Applications Department</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">&lt;/&gt;</span><span>Computer<br>Applications</span></a>
+      <nav id="site-nav" aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="events.html">Events</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html" aria-current="page">Contact</a></nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" hidden><span aria-hidden="true">☾</span></button>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1"><section class="page-intro"><div class="wrap">
+      <p class="eyebrow">Contact and join</p><h1>Get involved.</h1><p>Tell the department what you are interested in, from upcoming workshops to project collaboration.</p>
+    </div></section>
+<section class="section wrap contact-layout">
+  <div>
+    <h2>Send an enquiry</h2>
+    <p>This demonstration validates your details in the browser and displays a preview. It does not send or store the message.</p>
+    <h3>What can I ask about?</h3>
+    <ul class="contact-topics"><li>Department events and workshops</li><li>Student projects and collaboration</li><li>Joining a department activity</li></ul>
+  </div>
+  <form id="contact-form" class="contact-form" hidden>
+    <div class="field"><label for="full-name">Name</label><input id="full-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="name-error"><span id="name-error" class="error-message"></span></div>
+    <div class="field"><label for="email-address">Email</label><input id="email-address" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="email-error"><span id="email-error" class="error-message"></span></div>
+    <div class="field"><label for="enquiry-topic">Topic</label><select id="enquiry-topic" name="topic" required aria-describedby="topic-error"><option value="">Select a topic</option><option>Events and workshops</option><option>Project collaboration</option><option>Join an activity</option><option>Other</option></select><span id="topic-error" class="error-message"></span></div>
+    <div class="field"><label for="enquiry-message">Message</label><textarea id="enquiry-message" name="message" rows="5" minlength="10" maxlength="1000" required aria-describedby="message-error"></textarea><span id="message-error" class="error-message"></span></div>
+    <button class="button primary" type="submit">Preview enquiry <span aria-hidden="true">→</span></button>
+    <p id="contact-status" class="form-status" role="status"></p>
+    <section class="message-preview" id="message-preview" hidden aria-labelledby="preview-title"><h3 id="preview-title">Enquiry preview</h3><p id="preview-details"></p><p id="preview-message"></p></section>
+  </form>
+  <noscript><p>Enable JavaScript to use the enquiry preview.</p></noscript>
+</section>
+</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>Computer Applications Department</strong><p>Academic project site with sample events and imagery.</p></div>
+      <nav aria-label="Footer navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="events.html">Events</a> <a href="gallery.html">Gallery</a> <a href="contact.html">Contact</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
