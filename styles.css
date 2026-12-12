@@ -172,3 +172,8 @@ button { cursor: pointer; }
 }
 
 .gallery-slide img[src$=".png"] { object-fit: contain; background: var(--accent-soft); }
+@media (max-width: 360px) {
+  .gallery-controls .button { flex: 0 0 44px; padding-inline: 0; }
+  .gallery-controls .button span { display: none; }
+  #gallery-position { text-align: center; }
+}
